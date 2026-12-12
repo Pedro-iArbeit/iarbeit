@@ -1,0 +1,46 @@
+# ============================================================
+# REPOSITÓRIO PÚBLICO — SÓ EXECUTÁVEIS / INSTALADORES
+# Salvaguarda: NUNCA deixar entrar código-fonte aqui.
+# O código-fonte vive no repositório PRIVADO (tattoine).
+# ============================================================
+
+# ---- Código-fonte: proibido neste repositório ----
+*.py
+*.pyc
+*.pyo
+*.pyw
+*.pyx
+templates/
+static/
+*.html
+*.js
+*.css
+*.sql
+
+# ---- Segredos e dados (por garantia, nunca aqui) ----
+*.crt
+*.cert
+*.key
+*.pem
+*.pfx
+*.p12
+.env
+.env.*
+sistema.json
+*.db
+*.sqlite
+*.sqlite3
+
+# ---- Backups e temporários ----
+*_BKP_*
+*.bak
+*.tmp
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+
+# NOTA: os executáveis/instaladores (.exe, .msi, .zip de release
+# compilada) são adicionados à força quando existirem:
+#   git add -f iArbeit-Portal-1.1.exe
+# ou anexados como "Releases" do GitHub (recomendado para binários).
